@@ -1,0 +1,3 @@
+[submodule "child"]
+	path = child
+	url = https://github.com/windwings1106/gitstudy11_child.git
